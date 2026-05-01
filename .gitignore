@@ -1,0 +1,15 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Java build output
+out/
+*.class
+
+# Runtime application data and generated reports
+data/
+
+# Logs and temporary files
+*.log
+*.tmp
